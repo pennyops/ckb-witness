@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>ckb-witness anomalies</title>
-<link href="https://pennyops.github.io/ckb-witness/"/><id>https://pennyops.github.io/ckb-witness/feed.xml</id><updated>2026-11-30T15:15:09Z</updated>
+<link href="https://pennyops.github.io/ckb-witness/"/><id>https://pennyops.github.io/ckb-witness/feed.xml</id><updated>2026-11-30T15:44:07Z</updated>
 <author><name>ckb-witness</name></author>
+<entry><title>mainnet 2026-11-30T15:44:07Z: https://mainnet.ckb.dev/rpc lag 1 blocks</title><id>https://pennyops.github.io/ckb-witness/#mainnet-2026-11-30T15:44:07Z</id><updated>2026-11-30T15:44:07Z</updated><link href="https://pennyops.github.io/ckb-witness/"/><content type="text">https://mainnet.ckb.dev/rpc lag 1 blocks</content></entry>
 <entry><title>testnet 2026-11-30T15:15:09Z: https://testnet.ckb.dev/rpc lag 1 blocks</title><id>https://pennyops.github.io/ckb-witness/#testnet-2026-11-30T15:15:09Z</id><updated>2026-11-30T15:15:09Z</updated><link href="https://pennyops.github.io/ckb-witness/"/><content type="text">https://testnet.ckb.dev/rpc lag 1 blocks</content></entry>
 <entry><title>mainnet 2026-11-30T14:04:08Z: indexer idxlag err,0</title><id>https://pennyops.github.io/ckb-witness/#mainnet-2026-11-30T14:04:08Z</id><updated>2026-11-30T14:04:08Z</updated><link href="https://pennyops.github.io/ckb-witness/"/><content type="text">indexer idxlag err,0</content></entry>
 <entry><title>mainnet 2026-11-30T14:01:26Z: https://mainnet.ckb.dev/rpc lag 1 blocks</title><id>https://pennyops.github.io/ckb-witness/#mainnet-2026-11-30T14:01:26Z</id><updated>2026-11-30T14:01:26Z</updated><link href="https://pennyops.github.io/ckb-witness/"/><content type="text">https://mainnet.ckb.dev/rpc lag 1 blocks</content></entry>
